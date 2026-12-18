@@ -1,0 +1,1 @@
+﻿Funkcja obliczająca wynik działania 2+2: 2+2 = 4
